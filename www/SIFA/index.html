@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenido - FarmaSense</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+
+        body {
+            background-color: #f4f6f9;
+        }
+
+        .preview-container {
+            max-width: 1000px;
+            margin: 0 auto 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .stat-card-demo {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            width: 220px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border-left: 5px solid #ccc;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            opacity: 0.7;
+        }
+
+        .stat-card-demo h3 {
+            font-size: 2rem;
+            color: #999;
+            margin: 5px 0;
+            letter-spacing: 2px;
+        }
+        
+        .stat-card-demo p {
+            color: #aaa;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .stat-card-demo i {
+            float: right;
+            font-size: 2rem;
+            color: #ddd;
+        }
+
+        .card-demo {
+            background: white;
+            width: 260px;
+            padding: 30px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-top: 5px solid #999;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card-demo:hover {
+            transform: translateY(-5px);
+            border-top-color: #555;
+        }
+
+        .card-demo i {
+            font-size: 45px;
+            margin-bottom: 15px;
+            color: #999;
+        }
+
+        .card-demo h3 {
+            font-size: 1.4rem;
+            margin: 10px 0;
+            color: #555;
+        }
+
+        .card-demo p {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .section-title {
+            color: #555;
+            border-bottom-color: #ddd;
+        }
+
+        .slider { margin-bottom: 40px; }
+
+    </style>
+</head>
+<body>
+    
+    <nav id="Inicio">
+        <div class="nav-container">
+            <img src="logo.png" alt="logo" class="nav-logo">
+            <ul class="nav-links">
+                <li><a href="crearcuenta.php">Crear cuenta</a></li>
+                <li>
+                    <a href="iniciarsesion.php">
+                        Iniciar Sesión
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>    
+
+    <div class="slider">
+        <div class="slides">
+            <div class="slide"><img src="anuncio1.png" alt="Imagen 1"></div>
+            <div class="slide"><img src="anuncio2.png" alt="Imagen 2"></div>
+            <div class="slide"><img src="anuncio3.png" alt="Imagen 3"></div>
+            <div class="slide"><img src="anuncio4.png" alt="Imagen 4"></div>  
+        </div>
+    </div>
+
+    <div class="preview-container">
+        
+        <h2 class="section-title">Estado del Inventario</h2>
+
+        <div class="stats-row">
+            <div class="stat-card-demo">
+                <i class="fas fa-box"></i>
+                <h3>---</h3> <p>Productos Totales</p>
+            </div>
+            <div class="stat-card-demo">
+                <i class="fas fa-dollar-sign"></i>
+                <h3>$ ---</h3>
+                <p>Ventas de Hoy</p>
+            </div>
+            <div class="stat-card-demo">
+                <i class="fas fa-exclamation-triangle"></i>
+                <h3>---</h3>
+                <p>Por Agotarse</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Accesos Rápidos</h2>
+
+        <div class="cards-grid">
+            
+            <a href="iniciarsesion.php" class="card-demo">
+                <i class="fas fa-box-open"></i>
+                <h3>Dar de Alta</h3>
+                <p>Inicia sesión para registrar</p>
+            </a>
+
+            <a href="iniciarsesion.php" class="card-demo">
+                <i class="fas fa-shopping-cart"></i>
+                <h3>Venta / Salida</h3>
+                <p>Inicia sesión para vender</p>
+            </a>
+
+            <a href="iniciarsesion.php" class="card-demo">
+                <i class="fas fa-search"></i>
+                <h3>Consultar</h3>
+                <p>Inicia sesión para ver stock</p>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html> 
